@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <meta name="description" content="Portofolio teknis Muhamad Fakhri Aliudin, siswa Teknik Jaringan Komputer & Telekomunikasi (TJKT) SMKN 5 Kota Serang yang tersedia untuk proyek freelance.">
+  <title>Muhamad Fakhri Aliudin · Portofolio TJKT</title>
+
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('theme');
+        if (saved === 'dark' || saved === 'light') {
+          document.documentElement.setAttribute('data-theme', saved);
+        }
+      } catch (e) {
+        /* Abaikan jika penyimpanan lokal tidak tersedia */
+      }
+    })();
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a href="#konten-utama" class="skip-link">Lewati ke konten utama</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#atas" class="brand" aria-label="Beranda Muhamad Fakhri Aliudin">
+        mfa<span class="brand-suffix">.tjkt</span>
+      </a>
+
+      <div class="header-right">
+        <nav class="site-nav" aria-label="Navigasi utama">
+          <a href="#kemampuan">Kemampuan</a>
+          <a href="#proyek">Proyek</a>
+          <a href="#pendidikan">Riwayat</a>
+          <a href="#kontak">Kontak</a>
+        </nav>
+
+        <button
+          type="button"
+          class="theme-toggle"
+          id="themeToggle"
+          aria-label="Ubah ke mode gelap"
+          aria-pressed="false"
+          title="Ubah ke mode gelap"
+        >
+          <svg class="icon-moon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79Z"></path>
+          </svg>
+          <svg class="icon-sun" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <span class="theme-label" id="themeLabel">Gelap</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="konten-utama" class="container">
+    <div id="atas" class="top-anchor"></div>
+
+    <!-- 00: IDENTITAS & RINGKASAN -->
+    <section class="section hero" aria-labelledby="judul-identitas">
+      <div class="hero-content">
+        <div class="status-line">
+          <span class="status-dot" aria-hidden="true"></span>
+          <span class="status-text">Tersedia untuk proyek freelance</span>
+        </div>
+
+        <h1 id="judul-identitas" class="hero-name">Muhamad Fakhri Aliudin</h1>
+
+        <div class="hero-meta">
+          <p class="hero-meta-role">Teknik Jaringan Komputer &amp; Telekomunikasi (TJKT)</p>
+          <p class="hero-meta-sub">
+            <span class="meta-nowrap">SMKN 5 Kota Serang</span>
+            <span class="meta-dot" aria-hidden="true">·</span>
+            <span class="meta-nowrap">Angkatan 2027 · Serang</span>
+          </p>
+        </div>
+
+        <p class="hero-summary">
+          Berfokus pada instalasi, konfigurasi, dan perawatan jaringan komputer serta perangkat keras. Terbiasa menangani dasar routing, administrasi sistem operasi, dan pengecekan konektivitas secara terstruktur.
+        </p>
+
+        <div class="hero-links">
+          <a href="https://wa.me/6287817594538" class="text-link" target="_blank" rel="noopener noreferrer">
+            WhatsApp
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M7 17L17 7"></path>
+              <path d="M8 7h9v9"></path>
+            </svg>
+          </a>
+
+          <a href="mailto:aliudinfakhri99@gmail.com" class="text-link">Email</a>
+
+          <a href="https://github.com/aliudinfakhri" class="text-link" target="_blank" rel="noopener noreferrer">
+            GitHub
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M7 17L17 7"></path>
+              <path d="M8 7h9v9"></path>
+            </svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-media">
+        <div class="profile-frame">
+          <img
+            src="assets/profil.jpg"
+            alt="Foto profil Muhamad Fakhri Aliudin"
+            class="profile-photo"
+            width="360"
+            height="360"
+            loading="eager"
+          >
+        </div>
+      </div>
+    </section>
+
+    <!-- 01: KEMAMPUAN TEKNIS -->
+    <section id="kemampuan" class="section" aria-labelledby="judul-kemampuan">
+      <div class="section-heading">
+        <span class="section-index">01</span>
+        <h2 id="judul-kemampuan">Kemampuan Teknis</h2>
+      </div>
+
+      <div class="spec-grid">
+        <article class="spec-cell">
+          <p class="spec-code">01.1</p>
+          <h3 class="spec-title">Jaringan &amp; Routing</h3>
+          <ul class="spec-list">
+            <li>Pengkabelan LAN (UTP, RJ-45, Straight &amp; Cross)</li>
+            <li>Pengalamatan IPv4 dan subnetting dasar</li>
+            <li>Konfigurasi dasar MikroTik (DHCP, NAT, firewall dasar)</li>
+            <li>Pengaturan switch, VLAN dasar, dan access point Wi-Fi</li>
+          </ul>
+        </article>
+
+        <article class="spec-cell">
+          <p class="spec-code">01.2</p>
+          <h3 class="spec-title">Hardware &amp; Maintenance</h3>
+          <ul class="spec-list">
+            <li>Perakitan dan upgrade komponen komputer</li>
+            <li>Diagnosa serta troubleshooting perangkat keras</li>
+            <li>Perawatan berkala dan perapihan jalur kabel</li>
+            <li>Pengujian kontinuitas kabel dengan LAN tester</li>
+          </ul>
+        </article>
+
+        <article class="spec-cell">
+          <p class="spec-code">01.3</p>
+          <h3 class="spec-title">Sistem Operasi &amp; Server</h3>
+          <ul class="spec-list">
+            <li>Instalasi Windows dan Linux (Debian / Ubuntu Server)</li>
+            <li>Layanan jaringan dasar (DHCP, DNS, SSH, web server)</li>
+            <li>Pengelolaan akun pengguna dan hak akses</li>
+            <li>Partisi penyimpanan, pencadangan, dan pemulihan sistem</li>
+          </ul>
+        </article>
+
+        <article class="spec-cell">
+          <p class="spec-code">01.4</p>
+          <h3 class="spec-title">Tools &amp; Simulasi</h3>
+          <ul class="tag-list" aria-label="Daftar tools dan perangkat simulasi">
+            <li class="tag-item">Winbox</li>
+            <li class="tag-item">Cisco Packet Tracer</li>
+            <li class="tag-item">VirtualBox</li>
+            <li class="tag-item">CLI (ping, traceroute, ip)</li>
+            <li class="tag-item">Crimping Tool</li>
+            <li class="tag-item">LAN Tester</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- 02: PRAKTIK, LAB & PROYEK -->
+    <section id="proyek" class="section" aria-labelledby="judul-proyek">
+      <div class="section-heading">
+        <span class="section-index">02</span>
+        <h2 id="judul-proyek">Praktik, Lab &amp; Proyek</h2>
+      </div>
+
+      <div class="project-list">
+        <article class="project-item">
+          <div class="project-frame">
+            <img
+              src="assets/proyek-1.jpg"
+              alt="Muhamad Fakhri Aliudin memindai dokumen data pasien dengan komputer dan scanner"
+              class="project-photo"
+              loading="lazy"
+            >
+          </div>
+          <div class="project-body">
+            <div class="project-meta-row">
+              <h3 class="project-title">Digitalisasi Data Pasien (PKL)</h3>
+              <span class="mono-meta">2026</span>
+            </div>
+            <ul class="tag-list">
+              <li class="tag-item">Teramedik</li>
+              <li class="tag-item">Scanner</li>
+              <li class="tag-item">Komputer</li>
+            </ul>
+            <p class="project-desc">
+              Memindai dokumen data pasien di Rumah Sakit Budi Asih, lalu mengunggahnya ke sistem web dan aplikasi Teramedik menggunakan komputer kerja dan scanner.
+            </p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 03: PENDIDIKAN & PENGALAMAN -->
+    <section id="pendidikan" class="section" aria-labelledby="judul-pendidikan">
+      <div class="section-heading">
+        <span class="section-index">03</span>
+        <h2 id="judul-pendidikan">Pendidikan &amp; Pengalaman</h2>
+      </div>
+
+      <div class="cv-list">
+        <article class="cv-row">
+          <div class="cv-date">
+            <span class="mono-meta">Angkatan 2027</span>
+            <span class="cv-location">Serang</span>
+          </div>
+          <div class="cv-detail">
+            <h3 class="cv-title">SMKN 5 Kota Serang</h3>
+            <p class="cv-subtitle">Teknik Jaringan Komputer &amp; Telekomunikasi (TJKT)</p>
+            <p class="cv-note">Status saat ini: Siswa aktif (lulus 2027), tersedia untuk proyek freelance.</p>
+          </div>
+        </article>
+
+        <article class="cv-row">
+          <div class="cv-date">
+            <span class="mono-meta">27 Jan - 27 Mei 2026</span>
+            <span class="cv-location">PKL · Serang</span>
+          </div>
+          <div class="cv-detail">
+            <h3 class="cv-title">Rumah Sakit Budi Asih</h3>
+            <p class="cv-subtitle">Jl. KH. Sochari No.39, Sumurpecung, Kec. Serang, Kota Serang, Banten</p>
+            <p class="cv-note">Memindai data pasien, lalu mengunggahnya ke sistem web dan aplikasi Teramedik.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 04: KONTAK LANGSUNG -->
+    <section id="kontak" class="section section-last" aria-labelledby="judul-kontak">
+      <div class="section-heading">
+        <span class="section-index">04</span>
+        <h2 id="judul-kontak">Kontak Langsung</h2>
+      </div>
+
+      <p class="section-intro">
+        Silakan hubungi langsung untuk kebutuhan proyek freelance, instalasi dan konfigurasi jaringan, atau perawatan perangkat komputer.
+      </p>
+
+      <div class="contact-panel">
+        <div class="contact-row">
+          <span class="contact-label">WhatsApp</span>
+          <span class="contact-value">+62 878-1759-4538</span>
+          <div class="contact-actions">
+            <button
+              type="button"
+              class="btn-inline"
+              data-copy="+6287817594538"
+              data-label="Nomor WhatsApp"
+            >
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+              </svg>
+              <span class="btn-text">Salin</span>
+            </button>
+
+            <a
+              href="https://wa.me/6287817594538"
+              class="btn-inline btn-link-primary"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Kirim pesan
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M7 17L17 7"></path>
+                <path d="M8 7h9v9"></path>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="contact-row">
+          <span class="contact-label">Email</span>
+          <span class="contact-value">aliudinfakhri99@gmail.com</span>
+          <div class="contact-actions">
+            <button
+              type="button"
+              class="btn-inline"
+              data-copy="aliudinfakhri99@gmail.com"
+              data-label="Alamat email"
+            >
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+              </svg>
+              <span class="btn-text">Salin</span>
+            </button>
+            <a href="mailto:aliudinfakhri99@gmail.com" class="btn-inline">Tulis email</a>
+          </div>
+        </div>
+
+        <div class="contact-row">
+          <span class="contact-label">GitHub</span>
+          <span class="contact-value">github.com/aliudinfakhri</span>
+          <div class="contact-actions">
+            <a href="https://github.com/aliudinfakhri" class="btn-inline" target="_blank" rel="noopener noreferrer">
+              Buka profil
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M7 17L17 7"></path>
+                <path d="M8 7h9v9"></path>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <p id="copyFeedback" class="sr-only" aria-live="polite" role="status"></p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>&copy; 2026 Muhamad Fakhri Aliudin</span>
+      <span class="footer-meta">TJKT · SMKN 5 Kota Serang</span>
+    </div>
+  </footer>
+</body>
+</html>
