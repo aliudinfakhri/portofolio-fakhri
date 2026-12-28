@@ -449,6 +449,16 @@ h2 {
   text-wrap: balance;
 }
 
+.hero-greeting {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: 0.8125rem;
+  font-weight: 400;
+  letter-spacing: 0;
+  color: var(--text-muted);
+  margin-bottom: 4px;
+}
+
 .hero-meta {
   display: flex;
   flex-direction: column;
